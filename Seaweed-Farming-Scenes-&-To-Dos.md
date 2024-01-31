@@ -27,3 +27,5 @@ Scene 7: **Harvesting Scene**
 
 Scene 8: **Selling Scene**
 * Negotiates with different types of buyers in the office and sells the product
+* Depending on the buyer selected, the player will then package the seaweed to the consumers needs.
+* Seaweed will have to be checked for Quality and weighed/totaled. 
