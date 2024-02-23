@@ -1,6 +1,6 @@
 ## Already Added
--XR Rig
--Pickups
+- XR Rig
+- Pickups
 
 # In Process of Adding
--I am adding knife and rake pickup.
+- I am adding knife and rake pickup.
