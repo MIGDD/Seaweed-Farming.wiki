@@ -1,8 +1,8 @@
 ## Already Added
 - XR Rig
 - Pickups
-- Rake
 
 ## In Process of Adding
 - I am adding knife tool.
+- Rake Tool
 - Containers for storing seaweed
