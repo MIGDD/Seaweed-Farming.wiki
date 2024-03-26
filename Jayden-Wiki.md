@@ -12,5 +12,5 @@
 
 # Main Menu
 * The main menu will allow access to any scenes.
-* These scenes include "Office, Boat, Harvesting, and Selling," scenes.
+* These scenes include "Office, Boat, Harvesting, Farming, Selling, 
 
