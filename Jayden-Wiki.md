@@ -10,3 +10,7 @@
 
 ## I am in the process of doing research on some scripts. I have an idea to use some of the objects in my scene to display some information and transport to other scenes. I have to figure that out first.
 
+# Main Menu
+* The main menu will allow access to any scenes.
+* These scenes include "Office, Boat, Harvesting, and Selling," scenes.
+
