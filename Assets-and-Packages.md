@@ -6,6 +6,7 @@ General and Development:
 
 Water and Buoyancy:
 * Naughty Water Buoyancy (https://github.com/dbrizov/NaughtyWaterBuoyancy)
+* Depth Mask Tutorial Video (https://www.youtube.com/watch?v=z2uFaBoYhaY)
 
 Tools:
 * Gardening Tools Pack - 26 PBR Objects
