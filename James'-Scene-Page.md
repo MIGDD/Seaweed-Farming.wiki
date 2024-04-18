@@ -1,10 +1,11 @@
-## Already Added
+## Implemented
 - XR Rig
-- Pickups
+- Interactables
 - Simple Seaweed Count UI
-
-## In Process of Adding
-- Knife tool.
-- Rake Tool
+- Knife tool
 - Containers for storing seaweed
-- Combining boat and XR interactable scene
+
+## Partially Implemented
+- Rake Tool
+
+## Planned
